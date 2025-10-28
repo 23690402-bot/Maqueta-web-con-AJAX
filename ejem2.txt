@@ -1,0 +1,4 @@
+<p style="color:red;">Permanecer y crecer como número uno en la preferencia de sus clientes, mediante la 
+comercialización de una amplia variedad de productos de consumo con una excelente calidad,
+atención y servicio. <br>
+<img src="tienda.png" alt="Productos de abarrotes" style="width:300px; border-radius:10px; display:block; margin:20px auto;">

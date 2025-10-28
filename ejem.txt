@@ -1,0 +1,4 @@
+<p style="color:blue;">En Tienda de Abarrotes MISCELANEA GONZALES SANTIAGO encontrará todo lo que necesite <br>
+MISCELANEA GONZALES SANTIAGO la mejor tienda que podras encontrar en CIUDAD VALLES.tenemos de todo lo que necesite para el hogar
+<br>ofrecemos más que productos: también servicios que hacen tu vida más fácil
+<img src="tienda2.png" alt="Productos de abarrotes" style="width:300px; border-radius:10px; display:block; margin:20px auto;">
